@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Downloaded/generated data files
+*.txt
+*.csv
+*.json
+*.docx
+*.md
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
